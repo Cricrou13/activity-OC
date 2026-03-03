@@ -55,3 +55,5 @@ Returns `{ message: 'Modified!' }`
 Deletes product with given ID.
 
 Returns `{ message: 'Deleted!' }`
+
+Projet d'entrainement de DELCLOS CHRISTOPHE
